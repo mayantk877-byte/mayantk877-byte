@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 135" width="1200" height="135" role="img" aria-label="Footer wave — Thanks for visiting Mayan T's GitHub profile">
+  <defs>
+    <linearGradient id="waveFlow1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45">
+        <animate attributeName="stop-color" values="#38bdf8;#8b5cf6;#2dd4bf;#ec4899;#38bdf8" dur="10s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.5">
+        <animate attributeName="stop-color" values="#8b5cf6;#2dd4bf;#ec4899;#38bdf8;#8b5cf6" dur="10s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.45">
+        <animate attributeName="stop-color" values="#2dd4bf;#ec4899;#38bdf8;#8b5cf6;#2dd4bf" dur="10s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="waveFlow2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a">
+        <animate attributeName="stop-color" values="#0f172a;#17153b;#0b2436;#1e1233;#0f172a" dur="12s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#1e1b4b">
+        <animate attributeName="stop-color" values="#1e1b4b;#0f2942;#1f163f;#112a36;#1e1b4b" dur="12s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#0b1120">
+        <animate attributeName="stop-color" values="#0b1120;#1a1638;#0d2233;#0b1120" dur="12s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="footerText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e0f2fe">
+        <animate attributeName="stop-color" values="#e0f2fe;#c4b5fd;#99f6e4;#fbcfe8;#e0f2fe" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#c4b5fd">
+        <animate attributeName="stop-color" values="#c4b5fd;#99f6e4;#fbcfe8;#e0f2fe;#c4b5fd" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="1200" height="135" rx="18" ry="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <!-- Soft rear wave -->
+    <path fill="url(#waveFlow1)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0,45 Q300,5 600,45 T1200,35 L1200,135 L0,135 Z;
+                M0,32 Q300,68 600,28 T1200,48 L1200,135 L0,135 Z;
+                M0,45 Q300,5 600,45 T1200,35 L1200,135 L0,135 Z" />
+    </path>
+
+    <!-- Primary foreground wave -->
+    <path fill="url(#waveFlow2)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,62 Q300,28 600,58 T1200,46 L1200,135 L0,135 Z;
+                M0,48 Q300,76 600,42 T1200,62 L1200,135 L0,135 Z;
+                M0,62 Q300,28 600,58 T1200,46 L1200,135 L0,135 Z" />
+    </path>
+
+    <text x="600" y="92" text-anchor="middle" fill="url(#footerText)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="1.2">
+      Let's Build Something Impactful Together
+    </text>
+    <text x="600" y="116" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2">
+      CODE  •  LEARN  •  BUILD  •  SHIP
+    </text>
+  </g>
+</svg>
